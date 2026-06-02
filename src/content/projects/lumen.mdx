@@ -1,0 +1,42 @@
+---
+title: Lumen
+description: A multi-functional discord bot!
+date: 2025-11-16
+heroImage: /src/assets/Lumen.jpg
+heroImageCredit: 9in
+heroImageCreditUrl: https://x.com/9in_qin/status/1987512351248224599
+github: https://github.com/Seeesooo
+tags: ["Discord", "NodeJS", "SQLite"]
+---
+# lumen
+
+`lumen` is a modular Discord bot framework for building server utilities, activity analytics, games, and moderation tools with a clean, event-driven architecture.
+
+## Why I built it
+
+I wanted a flexible bot foundation that keeps command logic, event handling, and services separate so new features can be added quickly without breaking the core flow.
+
+## Features
+
+- Modular slash command structure across activity tracking, games, moderation, and utility commands.
+- Activity analytics, leaderboard reporting, and reward management backed by SQLite.
+- Health check, scheduler, and status rotation services for stable long-term operation.
+- Clean core modules for client setup, command loading, permissions, and error handling.
+
+## Tech Stack
+
+| Layer      | Technology             |
+| ---------- | ---------------------- |
+| Runtime    | Node.js                |
+| Bot SDK    | Discord.js             |
+| Database   | SQLite / better-sqlite3 |
+
+
+## Development notes
+
+The repository is organized so that `src/core` handles the bot bootstrap logic, `src/commands` holds command categories, `src/events` handles Discord gateway events, and `src/services` contains reusable service logic.
+
+Command files are easy to extend, and the analytics flow is designed to keep activity tracking and reporting separate from command execution.
+
+
+### Bot is currently not open-source!
